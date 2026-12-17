@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+/mobile/android
+/mobile/ios
+expo-env.d.ts
+nativewind-env.d.ts.bak
+*.log

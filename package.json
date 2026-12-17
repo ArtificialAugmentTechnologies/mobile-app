@@ -1,0 +1,24 @@
+{
+  "name": "gig-services-app",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "mobile",
+    "shared"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "mobile": "npm run start -w mobile",
+    "web": "npm run web -w mobile",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3"
+  }
+}

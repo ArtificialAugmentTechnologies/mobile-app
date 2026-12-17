@@ -1,0 +1,460 @@
+{
+  "theme": {
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "title": "Appearance"
+  },
+  "common": {
+    "back": "Go back",
+    "close": "Close",
+    "clear": "Clear",
+    "verified": "Verified",
+    "loading": "Loading",
+    "distanceKm": "{{value}} km",
+    "distanceM": "{{value}} m",
+    "rating": "Rated {{value}} out of 5",
+    "rateStar": "Give {{value}} out of 5 stars",
+    "step": "Step {{current}} of {{total}}",
+    "notFound": "We couldn't find that page",
+    "goHome": "Go to home",
+    "next": "Next",
+    "increase": "Increase: {{label}}",
+    "decrease": "Decrease: {{label}}",
+    "retry": "Try again",
+    "loadFailed": "Couldn't load this"
+  },
+  "pay": {
+    "perShift": "per shift",
+    "perHour": "per hour"
+  },
+  "status": {
+    "applied": "Applied",
+    "shortlisted": "Shortlisted",
+    "invited": "Invited",
+    "confirmed": "Confirmed",
+    "completed": "Completed",
+    "rejected": "Not selected",
+    "requested": "Requested",
+    "accepted": "Accepted",
+    "onTheWay": "On the way",
+    "arrived": "Arrived",
+    "fixing": "Fixing",
+    "cancelled": "Cancelled",
+    "pending": "Pending",
+    "paid": "Paid"
+  },
+  "otp": {
+    "label": "6-digit code",
+    "title": "Enter the code",
+    "subtitle": "Sent to {{phone}}",
+    "verify": "Verify",
+    "testCode": "Test version: use 123456",
+    "resendIn": "Send again in {{seconds}} s",
+    "resend": "Send code again",
+    "resent": "New code sent"
+  },
+  "gallery": {
+    "title": "Component gallery",
+    "apply": "Apply now",
+    "save": "Save",
+    "skip": "Skip",
+    "cancelShift": "Cancel shift",
+    "name": "Full name",
+    "namePlaceholder": "Enter your name",
+    "nameHint": "As on your ID card",
+    "phone": "Mobile number",
+    "phoneError": "Enter a 10-digit mobile number",
+    "otpError": "That code is not right. Try again.",
+    "jobTitle": "Wedding serving staff",
+    "jobMeta": "Sat, 6 pm to 11 pm · Fairlands",
+    "slots": "{{filled}} of {{total}} filled",
+    "urgent": "Urgent",
+    "food": "Food provided",
+    "festival": "Festival",
+    "boosted": "Boosted",
+    "emptyTitle": "No jobs yet",
+    "emptyBody": "New jobs near you will show up here. Try a wider distance.",
+    "emptyAction": "Change filters",
+    "openSheet": "Open filters",
+    "sheetTitle": "Filter jobs",
+    "showToast": "Show message",
+    "toastSuccess": "Application sent!",
+    "toastError": "Something went wrong. Please try again.",
+    "morning": "Morning",
+    "evening": "Evening",
+    "night": "Night",
+    "toggleLoading": "Show loading"
+  },
+  "onboarding": {
+    "language": "Choose your language",
+    "workTitle": "Find part-time work",
+    "workBody": "Pick shifts near you that fit around college or your main job.",
+    "hireTitle": "Hire help quickly",
+    "hireBody": "Find extra hands for your shop, wedding or event.",
+    "fixTitle": "Fix a puncture fast",
+    "fixBody": "Call a mechanic to your bike, or find the nearest shop.",
+    "start": "Get started",
+    "skip": "Skip"
+  },
+  "login": {
+    "title": "Enter your mobile number",
+    "subtitle": "We'll send you a code to sign in.",
+    "phone": "Mobile number",
+    "send": "Send code"
+  },
+  "apiErrors": {
+    "otp_invalid": "That code is not right. Try again.",
+    "otp_locked": "Too many tries. Ask for a new code.",
+    "network": "No internet. Check your connection and try again.",
+    "unknown": "Something went wrong. Please try again.",
+    "job_full": "All places are filled for this job.",
+    "invite_expired": "This invitation has expired.",
+    "not_allowed": "That can't be done right now.",
+    "not_found": "We couldn't find that. It may have been removed."
+  },
+  "roles": {
+    "title": "What do you want to do?",
+    "subtitle": "You can add another one later.",
+    "worker": {
+      "title": "I want work",
+      "body": "Part-time shifts at events and shops"
+    },
+    "business": {
+      "title": "I want to hire",
+      "body": "Staff for catering, shops and functions"
+    },
+    "customer": {
+      "title": "I need a vehicle service",
+      "body": "Puncture and bike help near you"
+    },
+    "partner": {
+      "title": "I run a puncture or service shop",
+      "body": "Get requests from riders nearby"
+    },
+    "changeNumber": "Use a different number"
+  },
+  "setup": {
+    "aboutYou": "About you",
+    "yourWork": "Your work",
+    "safety": "Safety and ID",
+    "yourBusiness": "Your business",
+    "location": "Where you are",
+    "yourBike": "Your bike",
+    "yourShop": "Your shop",
+    "servicesPrices": "Services and prices",
+    "hoursArea": "Hours and area",
+    "finish": "Finish",
+    "start": "Go to home",
+    "doneTitle": "You're all set!",
+    "doneBody": {
+      "worker": "Your profile is saved. Next, find a shift you like.",
+      "business": "Your business is saved. Next, post your first job.",
+      "customer": "We'll find help near you whenever you need it.",
+      "partner": "Your shop is saved. Next, go online to get requests."
+    },
+    "checkFields": "Please check the parts marked in red"
+  },
+  "fields": {
+    "name": "Full name",
+    "namePlaceholder": "Enter your name",
+    "age": "Your age",
+    "gender": "Gender (optional)",
+    "occupation": "College or occupation",
+    "occupationPlaceholder": "Example: Govt Arts College",
+    "locality": "Area",
+    "localityPlaceholder": "Choose your area",
+    "skills": "What can you do?",
+    "chooseAll": "Choose all that fit",
+    "availability": "When can you work?",
+    "languages": "Languages you speak",
+    "expectedPay": "Pay you expect per shift",
+    "emergencyPhone": "Emergency contact number",
+    "emergencyHint": "A family member or friend we can call",
+    "businessName": "Business name",
+    "businessType": "Type of business",
+    "other": "Other",
+    "contactName": "Contact person",
+    "address": "Address",
+    "addressPlaceholder": "Door number and street",
+    "gst": "GST number (optional)",
+    "vehicleNumber": "Bike number (optional)",
+    "vehicleHint": "Helps the mechanic spot your bike",
+    "vehicleModel": "Bike model (optional)",
+    "shopName": "Shop name",
+    "ownerName": "Owner's name",
+    "servicesHint": "Choose what you offer and set your price.",
+    "priceFrom": "price starts at",
+    "opensAt": "Opens at",
+    "closesAt": "Closes at",
+    "radius": "How far will you travel?",
+    "shopOnly": "At my shop only"
+  },
+  "ages": {
+    "under18": "Under 18",
+    "18-20": "18–20",
+    "21-25": "21–25",
+    "26-35": "26–35",
+    "36plus": "36 or over"
+  },
+  "genders": {
+    "female": "Female",
+    "male": "Male",
+    "other": "Other"
+  },
+  "skills": {
+    "serving": "Serving food",
+    "packing": "Packing",
+    "billing": "Billing",
+    "cleaning": "Cleaning",
+    "cookingHelp": "Cooking help",
+    "delivery": "Delivery"
+  },
+  "availability": {
+    "weekdayDays": "Weekdays, daytime",
+    "weekdayEvenings": "Weekday evenings",
+    "weekends": "Weekends",
+    "festivals": "Festival days"
+  },
+  "photo": {
+    "yours": "Add your photo",
+    "yoursHint": "A clear photo of your face helps people recognise you",
+    "logo": "Add your logo",
+    "logoHint": "Or a photo of your shop",
+    "shop": "Add a shop photo",
+    "shopHint": "Helps riders find you",
+    "id": "Add a photo of your ID (optional)",
+    "workerIdHint": "Aadhaar or college ID. Needed for the Verified badge.",
+    "partnerIdHint": "Owner's ID. Needed for the Verified badge.",
+    "cameraWhy": "The camera is only used when you take a photo here.",
+    "camera": "Take a photo",
+    "gallery": "Choose from gallery",
+    "remove": "Remove photo",
+    "cameraDenied": "Camera is turned off for this app. You can allow it in phone settings.",
+    "failed": "Couldn't get that photo. Please try again."
+  },
+  "errors": {
+    "phone": "Enter a 10-digit mobile number",
+    "name": "Enter the name",
+    "required": "Please fill this in",
+    "choose": "Please choose one",
+    "chooseOne": "Choose at least one",
+    "under18": "You must be 18 or older to work through this app",
+    "address": "Enter your full address",
+    "gst": "Check the GST number. It has 15 characters.",
+    "vehicle": "Check the bike number. Example: TN 30 AB 1234",
+    "hours": "Closing time must be after opening time",
+    "tooLong": "That's too long. Please shorten it."
+  },
+  "home": {
+    "hello": "Hello, {{name}}",
+    "editProfile": "Edit profile",
+    "soonTitle": "Your home screen is coming next",
+    "soonBody": "This version covers sign-in and profiles.",
+    "switchRole": "Switch or add a role",
+    "logout": "Log out",
+    "goodMorning": "Good morning",
+    "goodAfternoon": "Good afternoon",
+    "goodEvening": "Good evening",
+    "shifts": "Shifts done",
+    "rating": "Your rating",
+    "available": "Available this weekend",
+    "availableBody": "Businesses can invite you to shifts",
+    "notAvailable": "Not available this weekend",
+    "notAvailableBody": "Turn on to get invitations",
+    "picked": "Picked for you",
+    "pickedBody": "Based on your skills and free time",
+    "near": "Jobs near you"
+  },
+  "tabs": {
+    "home": "Home",
+    "search": "Search",
+    "jobs": "My jobs",
+    "chat": "Chat",
+    "profile": "Profile"
+  },
+  "dates": {
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "minutes": "{{minutes}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min"
+  },
+  "match": {
+    "skills": "Matches your skills",
+    "availability": "When you're free",
+    "nearby": "Close to you",
+    "pay": "Pays what you asked"
+  },
+  "jobs": {
+    "all": "All",
+    "boosted": "Boosted",
+    "slots": "{{filled}} of {{total}} filled",
+    "save": "Save job",
+    "unsave": "Remove from saved",
+    "emptyTitle": "No jobs yet",
+    "emptyBody": "New jobs near you will show up here.",
+    "date": "Date",
+    "length": "Shift length",
+    "away": "Away",
+    "hours": "{{hours}} hours",
+    "businessJobs": "{{number}} jobs posted on this app",
+    "payTitle": "Your pay",
+    "payPerHour": "Pay per hour",
+    "payPerShift": "Pay for the shift",
+    "youEarn": "You earn",
+    "forShift": "for the shift",
+    "whereWhen": "When and where",
+    "openMap": "Open in Google Maps",
+    "about": "About the work",
+    "ready": "Get ready",
+    "dress": "What to wear",
+    "bring": "What to bring",
+    "skill": "Skill",
+    "requirement": "Requirement",
+    "adultsOnly": "18 years or older",
+    "apply": "Apply now",
+    "full": "All places filled",
+    "viewApplication": "View status",
+    "share": "Share job",
+    "shareText": "{{role}} needed at {{business}}. {{when}}. Pay: {{pay}}. {{link}}"
+  },
+  "tags": {
+    "urgent": "Urgent",
+    "food": "Food provided",
+    "travel": "Travel allowance",
+    "sameDayPay": "Same-day pay",
+    "festival": "Festival"
+  },
+  "dress": {
+    "blackWhite": "White shirt, black trousers",
+    "uniformGiven": "Uniform given at work",
+    "neatCasual": "Clean, comfortable clothes"
+  },
+  "bring": {
+    "idCard": "ID card",
+    "closedShoes": "closed shoes",
+    "waterBottle": "water bottle",
+    "hairCover": "hair cover"
+  },
+  "apply": {
+    "title": "Apply for this job",
+    "body": "The business will see your profile, skills and rating.",
+    "note": "Add a note (optional)",
+    "notePlaceholder": "Example: I have served at 5 weddings",
+    "send": "Send application",
+    "sent": "Application sent!",
+    "sentBody": "You can follow it in My jobs.",
+    "track": "See my jobs"
+  },
+  "filters": {
+    "title": "Filters",
+    "openCount": "Filters, {{number}} on",
+    "type": "Type of work",
+    "when": "When",
+    "shift": "Shift time",
+    "minPay": "Lowest pay per shift",
+    "anyPay": "Any pay",
+    "distance": "How far you'll go",
+    "show": "Show jobs",
+    "reset": "Clear filters",
+    "dates": {
+      "any": "Any day",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "weekend": "This weekend",
+      "week": "Next 7 days"
+    },
+    "shifts": {
+      "morning": "Morning",
+      "evening": "Evening",
+      "night": "Night"
+    }
+  },
+  "search": {
+    "title": "Find work",
+    "placeholder": "Job, business or area",
+    "sort": "Sort by",
+    "sorts": {
+      "nearest": "Nearest",
+      "highestPay": "Top pay",
+      "soonest": "Soonest"
+    },
+    "found": "Jobs found: {{number}}",
+    "emptyTitle": "No jobs match",
+    "emptyBody": "Try fewer filters or a wider distance."
+  },
+  "myJobs": {
+    "title": "My jobs",
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "Jobs you apply for will show up here.",
+    "find": "Find jobs"
+  },
+  "application": {
+    "title": "Application status",
+    "toCome": "Still to come",
+    "yourNote": "Your note",
+    "withdraw": "Withdraw application",
+    "withdrawTitle": "Withdraw this application?",
+    "withdrawBody": "You can apply again while places are open.",
+    "keep": "Keep it",
+    "withdrawn": "Application withdrawn"
+  },
+  "invite": {
+    "title": "Invitation",
+    "banner": "{{business}} wants you for a shift",
+    "timeLeft": "{{time}} left to answer",
+    "expired": "The time to answer has passed",
+    "heading": "You're invited to work!",
+    "answerIn": "Answer within",
+    "details": "See full details",
+    "accept": "Accept shift",
+    "decline": "Decline",
+    "accepted": "Shift confirmed. See you there!",
+    "declined": "Invitation declined",
+    "answered": "You've already answered this invitation"
+  },
+  "shift": {
+    "title": "Your shift",
+    "today": "Your shift today",
+    "working": "Working now",
+    "notStarted": "Not started",
+    "open": "Go to check-in",
+    "view": "See shift timer",
+    "checkIn": "Check in",
+    "checkedIn": "You're checked in. Have a good shift!",
+    "testLocation": "Test version: your location is not checked",
+    "hours": "Shift time",
+    "venue": "Venue",
+    "ofHours": "of {{hours}} hours",
+    "checkOut": "Check out",
+    "checkOutTitle": "Finish your shift?",
+    "checkOutBody": "Your hours stop now and the business is asked to pay you.",
+    "keepWorking": "Keep working",
+    "doneTitle": "Great work!",
+    "doneBody": "{{business}} will now pay you for this shift.",
+    "worked": "You worked {{time}}"
+  },
+  "earnings": {
+    "title": "Earnings",
+    "last30": "Last 30 days",
+    "toCome": "Waiting to be paid",
+    "rating": "Your rating from businesses",
+    "shifts": "Paid shifts",
+    "emptyTitle": "No earnings yet",
+    "emptyBody": "Finish a shift and your pay will show up here."
+  },
+  "saved": {
+    "title": "Saved jobs",
+    "emptyTitle": "No saved jobs",
+    "emptyBody": "Tap the bookmark on a job to keep it here."
+  },
+  "chat": {
+    "emptyTitle": "No messages yet",
+    "emptyBody": "When a business confirms you, you can message them here."
+  },
+  "profile": {
+    "language": "Language",
+    "idChecking": "ID being checked",
+    "idMissing": "No ID added yet"
+  }
+}
