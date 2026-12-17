@@ -3,7 +3,6 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { View } from 'react-native';
-import Svg, { Circle } from 'react-native-svg';
 import { RoleTile } from '@/components/features/jobs/JobCard';
 import { SuccessAnimation } from '@/components/features/SuccessAnimation';
 import {
@@ -14,6 +13,7 @@ import {
   EmptyState,
   InfoRow,
   PriceTag,
+  Ring,
   Screen,
   showToast,
   Skeleton,
@@ -25,7 +25,6 @@ import { useApplication, useCheckIn, useCheckOut } from '@/hooks/useJobs';
 import { useNow } from '@/hooks/useNow';
 import { useLocale } from '@/i18n';
 import { formatClock, formatDuration } from '@/services/format';
-import { useTheme } from '@/theme/ThemeProvider';
 
 const back = () => (router.canGoBack() ? router.back() : router.replace('/worker/home'));
 
@@ -135,46 +134,16 @@ function Shift({ application }: { application: Application }) {
   );
 }
 
-const SIZE = 232;
-const STROKE = 14;
-const RADIUS = (SIZE - STROKE) / 2;
-const LENGTH = 2 * Math.PI * RADIUS;
-
 /** Counts down to the start, then fills the ring as the shift goes on. */
 function ShiftClock({ application: { job, checkedInAt } }: { application: Application }) {
   const { t } = useTranslation();
-  const { colors } = useTheme();
   const now = useNow();
   const worked = checkedInAt ? now - Date.parse(checkedInAt) : 0;
   const progress = Math.min(1, worked / (shiftHours(job) * 3_600_000));
 
   return (
-    <View style={{ width: SIZE, height: SIZE }} className="items-center justify-center">
-      <Svg width={SIZE} height={SIZE} style={{ position: 'absolute' }}>
-        <Circle
-          cx={SIZE / 2}
-          cy={SIZE / 2}
-          r={RADIUS}
-          stroke={colors.surfaceAlt}
-          strokeWidth={STROKE}
-          fill="none"
-        />
-        {checkedInAt && (
-          <Circle
-            cx={SIZE / 2}
-            cy={SIZE / 2}
-            r={RADIUS}
-            stroke={colors.success}
-            strokeWidth={STROKE}
-            strokeLinecap="round"
-            strokeDasharray={LENGTH}
-            // Never quite empty, so the ring visibly starts the moment they check in.
-            strokeDashoffset={LENGTH * (1 - Math.max(0.01, progress))}
-            fill="none"
-            transform={`rotate(-90 ${SIZE / 2} ${SIZE / 2})`}
-          />
-        )}
-      </Svg>
+    // Never quite empty, so the ring visibly starts the moment they check in.
+    <Ring size={232} value={checkedInAt ? Math.max(0.01, progress) : 0}>
       <View className="items-center gap-2">
         <View>
           <Badge
@@ -190,7 +159,7 @@ function ShiftClock({ application: { job, checkedInAt } }: { application: Applic
           {t('shift.ofHours', { hours: shiftHours(job) })}
         </Text>
       </View>
-    </View>
+    </Ring>
   );
 }
 

@@ -17,6 +17,7 @@ export * from './PressableScale';
 export * from './PriceTag';
 export * from './ProgressBar';
 export * from './RatingStars';
+export * from './Ring';
 export * from './Screen';
 export * from './SegmentedControl';
 export * from './Skeleton';

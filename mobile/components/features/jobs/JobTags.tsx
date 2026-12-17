@@ -9,6 +9,7 @@ const looks: Record<JobTag, { tone: Tone; icon: IconName }> = {
   sameDayPay: { tone: 'accent', icon: 'pay' },
   food: { tone: 'success', icon: 'catering' },
   travel: { tone: 'info', icon: 'travel' },
+  womenOnly: { tone: 'secondary', icon: 'person' },
   festival: { tone: 'primary', icon: 'festival' },
 };
 const ORDER = Object.keys(looks) as JobTag[];

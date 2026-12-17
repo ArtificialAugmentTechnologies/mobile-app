@@ -1,4 +1,10 @@
-import { jobRoleById, localityById, verticalById, type JobListing } from '@app/shared';
+import {
+  jobRoleById,
+  localityById,
+  verticalById,
+  type JobListing,
+  type JobPost,
+} from '@app/shared';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { View } from 'react-native';
@@ -31,7 +37,7 @@ export function useDistanceText() {
   };
 }
 
-export function RoleTile({ job, size = 52 }: { job: JobListing; size?: number }) {
+export function RoleTile({ job, size = 52 }: { job: JobPost; size?: number }) {
   return (
     <View
       className="items-center justify-center rounded-md"

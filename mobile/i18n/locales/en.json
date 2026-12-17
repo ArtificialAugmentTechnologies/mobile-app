@@ -26,7 +26,24 @@
   },
   "pay": {
     "perShift": "per shift",
-    "perHour": "per hour"
+    "perHour": "per hour",
+    "title": "Pay your staff",
+    "invoice": "Invoice",
+    "due": "{{amount}} to pay, {{number}} staff",
+    "shiftOn": "Shift on {{day}}",
+    "review": "Review and pay",
+    "wages": "Staff pay",
+    "commission": "Platform fee (10%)",
+    "total": "Total",
+    "fullPay": "Workers always get their full pay. The fee is added on top.",
+    "payNow": "Pay {{amount}}",
+    "confirmTitle": "Pay {{amount}}?",
+    "confirmBody": "Staff to be paid: {{number}}",
+    "testOnly": "Test version: no real money moves",
+    "payUpi": "Pay with UPI",
+    "notYet": "Not yet",
+    "done": "Everyone is paid",
+    "nothing": "Nothing to pay"
   },
   "status": {
     "applied": "Applied",
@@ -244,7 +261,10 @@
     "gst": "Check the GST number. It has 15 characters.",
     "vehicle": "Check the bike number. Example: TN 30 AB 1234",
     "hours": "Closing time must be after opening time",
-    "tooLong": "That's too long. Please shorten it."
+    "tooLong": "That's too long. Please shorten it.",
+    "chooseDay": "Choose at least one day",
+    "describe": "Describe the work in a sentence or two",
+    "payLow": "That is less than ₹200 for the shift. Please check the pay."
   },
   "home": {
     "hello": "Hello, {{name}}",
@@ -271,7 +291,9 @@
     "search": "Search",
     "jobs": "My jobs",
     "chat": "Chat",
-    "profile": "Profile"
+    "profile": "Profile",
+    "applicants": "Applicants",
+    "post": "Post job"
   },
   "dates": {
     "today": "Today",
@@ -323,7 +345,8 @@
     "food": "Food provided",
     "travel": "Travel allowance",
     "sameDayPay": "Same-day pay",
-    "festival": "Festival"
+    "festival": "Festival",
+    "womenOnly": "Women-only shift"
   },
   "dress": {
     "blackWhite": "White shirt, black trousers",
@@ -455,6 +478,148 @@
   "profile": {
     "language": "Language",
     "idChecking": "ID being checked",
-    "idMissing": "No ID added yet"
+    "idMissing": "No ID added yet",
+    "businessChecking": "Business being checked"
+  },
+  "rate": {
+    "title": "How did it go?",
+    "send": "Send rating",
+    "thanks": "Thanks for rating",
+    "business": "Rate this business",
+    "yours": "Your rating"
+  },
+  "dashboard": {
+    "staffReady": "staff confirmed",
+    "applicationsToday": "Applications today",
+    "spent30": "Paid to staff, last 30 days",
+    "todaysShift": "Today's shift",
+    "findWorkers": "Find workers",
+    "yourAds": "Your job ads"
+  },
+  "ads": {
+    "title": "Job ad",
+    "staffed": "{{number}} of {{total}} staff confirmed",
+    "toReview": "{{number}} to review",
+    "emptyTitle": "No job ads yet",
+    "emptyBody": "Post a job and workers nearby will see it.",
+    "post": "Post a job"
+  },
+  "candidates": {
+    "title": "Applicants",
+    "applied": "New",
+    "shortlisted": "Shortlisted",
+    "invited": "Invited",
+    "confirmed": "Confirmed",
+    "rejected": "Not selected",
+    "pickSeveral": "Choose several",
+    "stopPicking": "Stop choosing",
+    "demoAnswers": "Test version: people answer by themselves in a few seconds",
+    "emptyTitle": "Nobody here yet",
+    "emptyBody": "You can also search for workers and invite them yourself."
+  },
+  "decide": {
+    "shortlist": "Shortlist",
+    "reject": "Reject",
+    "invite": "Invite",
+    "inviteNumber": "Invite ({{number}})",
+    "done": {
+      "shortlist": "Added to your shortlist",
+      "reject": "Moved to not selected",
+      "invite": "Invitation sent"
+    }
+  },
+  "compare": {
+    "button": "Compare",
+    "title": "Compare workers",
+    "hint": "Choose 2 or 3 people to compare",
+    "rating": "Rating",
+    "jobs": "Jobs done",
+    "distance": "Distance",
+    "pay": "Expected pay",
+    "verified": "ID verified",
+    "skills": "Skills",
+    "languages": "Languages",
+    "yes": "Yes",
+    "no": "Not yet"
+  },
+  "workers": {
+    "title": "Worker",
+    "jobsDone": "{{number}} jobs",
+    "search": "Search by name or area",
+    "searchPlaceholder": "Example: Fairlands",
+    "favourites": "Favourites",
+    "available": "Available now",
+    "favourite": "Add to favourites",
+    "unfavourite": "Remove from favourites",
+    "emptyTitle": "No workers match",
+    "emptyBody": "Try another skill or clear the filters.",
+    "freeOn": "Free to work",
+    "inviteHere": "Invite to this job",
+    "inviteToJob": "Invite to a job",
+    "chooseJob": "Which job?",
+    "goodFit": "Good fit"
+  },
+  "post": {
+    "whoTitle": "Who do you need?",
+    "whenTitle": "When?",
+    "payTitle": "Pay and perks",
+    "detailsTitle": "Details and place",
+    "reviewTitle": "Check and publish",
+    "template": "Start from an example",
+    "role": "Or choose the work",
+    "people": "How many people",
+    "days": "Days (choose one or more)",
+    "startsAt": "Starts at",
+    "repeat": "Repeat every week",
+    "once": "No, just once",
+    "weeks": "For {{weeks}} weeks",
+    "repeats": "{{days}}, every week for {{weeks}} weeks",
+    "noDay": "Choose the days next",
+    "perShift": "Per shift",
+    "perHour": "Per hour",
+    "payEach": "Pay for each person",
+    "perks": "What else do they get?",
+    "costPerShift": "Your cost per shift",
+    "describe": "About the work",
+    "describePlaceholder": "Example: Serve dinner for 400 guests with a team of ten",
+    "boost": "Boost this ad for {{price}}",
+    "boostHint": "Adds a Boosted badge. Nothing is charged in this test version.",
+    "publish": "Publish job",
+    "doneTitle": "Your job is live!",
+    "doneBody": "Job ads posted: {{number}}. Workers nearby can apply now."
+  },
+  "attendance": {
+    "title": "Attendance",
+    "open": "Take attendance",
+    "arrived": "{{number}} of {{total}} arrived",
+    "notHere": "Not here yet",
+    "here": "Arrived",
+    "noShow": "Didn't come",
+    "working": "Working, {{time}}",
+    "finished": "Finished, {{time}}",
+    "rate": "Rate",
+    "undo": "Undo",
+    "emptyTitle": "No confirmed staff",
+    "emptyBody": "People who accept your invitation show up here."
+  },
+  "plans": {
+    "title": "Plans",
+    "subtitle": "Post more jobs and get seen first.",
+    "testOnly": "Test version: example prices, nothing is charged",
+    "names": {
+      "free": "Free",
+      "pro": "Pro",
+      "premium": "Premium"
+    },
+    "perMonth": "per month",
+    "current": "Your plan",
+    "best": "Most included",
+    "ads": "{{number}} job ads a month",
+    "adsNoLimit": "As many job ads as you like",
+    "boosts": "{{number}} boosts a month",
+    "noBoosts": "Boosts cost extra",
+    "support": "Priority support",
+    "choose": "Choose {{plan}}",
+    "changed": "Plan changed"
   }
 }

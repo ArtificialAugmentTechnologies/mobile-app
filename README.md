@@ -28,5 +28,6 @@ npm test
 | Colours, spacing, type sizes | `mobile/theme/tokens.ts` |
 | Text in any language | `mobile/i18n/locales/*.json` |
 | Job and service categories | `shared/src/verticals.ts` |
-| Demo jobs and businesses | `shared/src/seed/` |
+| Job templates, plans and prices | `shared/src/hiring.ts` |
+| Demo jobs, businesses and workers | `shared/src/seed/` |
 | Logo and icons (placeholders for now) | `mobile/assets/brand/` |

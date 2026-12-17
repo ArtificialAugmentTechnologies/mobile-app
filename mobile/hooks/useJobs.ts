@@ -91,3 +91,5 @@ export const useCheckOut = (applicationId: string) =>
   useJobMutation((userId, _: void) => jobsApi.checkOut(userId, applicationId));
 export const useSetAvailable = () =>
   useJobMutation((userId, available: boolean) => jobsApi.setAvailable(userId, available));
+export const useRateBusiness = (applicationId: string) =>
+  useJobMutation((userId, stars: number) => jobsApi.rateBusiness(userId, applicationId, stars));

@@ -1,36 +1,21 @@
-import { LOCALE_NAMES, LOCALES } from '@app/shared';
 import { router } from 'expo-router';
-import { useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { AccountMenu, MenuGroup } from '@/components/features/AccountMenu';
 import { MenuRow } from '@/components/features/MenuRow';
 import { useTabBarSpace } from '@/components/features/TabBar';
-import {
-  Avatar,
-  Badge,
-  BottomSheet,
-  Button,
-  Chip,
-  RatingStars,
-  SegmentedControl,
-  Text,
-} from '@/components/ui';
+import { Avatar, Badge, RatingStars, Text } from '@/components/ui';
 import { useWorkerSummary } from '@/hooks/useJobs';
-import { useLocale } from '@/i18n';
 import { useSession } from '@/store/session';
-import { useSettings } from '@/store/settings';
 import { spacing } from '@/theme/tokens';
 
 export default function WorkerProfile() {
   const { t } = useTranslation();
-  const locale = useLocale();
   const insets = useSafeAreaInsets();
   const bottom = useTabBarSpace();
-  const { user, signOut } = useSession();
-  const { themeMode, setThemeMode, setLanguage } = useSettings();
+  const user = useSession((state) => state.user);
   const { data: summary } = useWorkerSummary();
-  const [sheet, setSheet] = useState<'language' | 'theme' | null>(null);
   const profile = user?.profiles.worker;
   if (!profile) return null;
 
@@ -67,7 +52,7 @@ export default function WorkerProfile() {
         </View>
       </View>
 
-      <Group>
+      <MenuGroup>
         <MenuRow
           icon="person"
           label={t('home.editProfile')}
@@ -83,62 +68,8 @@ export default function WorkerProfile() {
           label={t('saved.title')}
           onPress={() => router.push('/worker/saved')}
         />
-      </Group>
-      <Group>
-        <MenuRow
-          icon="languages"
-          label={t('profile.language')}
-          value={LOCALE_NAMES[locale]}
-          onPress={() => setSheet('language')}
-        />
-        <MenuRow
-          icon="palette"
-          label={t('theme.title')}
-          value={t(`theme.${themeMode}`)}
-          onPress={() => setSheet('theme')}
-        />
-        <MenuRow icon="swap" label={t('home.switchRole')} onPress={() => router.push('/role')} />
-      </Group>
-      <Button
-        variant="ghost"
-        icon="logout"
-        label={t('home.logout')}
-        onPress={() => void signOut().then(() => router.replace('/'))}
-      />
-
-      <BottomSheet
-        open={sheet === 'language'}
-        onClose={() => setSheet(null)}
-        title={t('profile.language')}
-      >
-        <View className="flex-row flex-wrap gap-2">
-          {LOCALES.map((code) => (
-            <Chip
-              key={code}
-              label={LOCALE_NAMES[code]}
-              selected={code === locale}
-              onPress={() => setLanguage(code)}
-            />
-          ))}
-        </View>
-      </BottomSheet>
-      <BottomSheet open={sheet === 'theme'} onClose={() => setSheet(null)} title={t('theme.title')}>
-        <SegmentedControl
-          accessibilityLabel={t('theme.title')}
-          value={themeMode}
-          onChange={setThemeMode}
-          options={(['system', 'light', 'dark'] as const).map((value) => ({
-            value,
-            label: t(`theme.${value}`),
-          }))}
-        />
-      </BottomSheet>
+      </MenuGroup>
+      <AccountMenu />
     </ScrollView>
   );
 }
-
-const Group = ({ children }: { children: ReactNode }) => (
-  <View className="overflow-hidden rounded-lg border border-border bg-surface py-1">
-    {children}
-  </View>
-);

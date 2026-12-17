@@ -58,7 +58,14 @@ export const JOB_ROLES: readonly JobRole[] = (
 
 export const jobRoleById = (id: string) => JOB_ROLES.find((role) => role.id === id);
 
-export const JOB_TAGS = ['urgent', 'food', 'travel', 'sameDayPay', 'festival'] as const;
+export const JOB_TAGS = [
+  'urgent',
+  'food',
+  'travel',
+  'sameDayPay',
+  'festival',
+  'womenOnly',
+] as const;
 export type JobTag = (typeof JOB_TAGS)[number];
 export const DRESS_CODES = ['blackWhite', 'uniformGiven', 'neatCasual'] as const;
 export const BRING_ITEMS = ['idCard', 'closedShoes', 'waterBottle', 'hairCover'] as const;
@@ -120,6 +127,8 @@ export interface Application {
   checkedOutAt: string | null;
   /** Set when the shift ends. */
   payment: { amount: number; status: PaymentStatus } | null;
+  /** Stars the worker gave the business. */
+  stars: number | null;
 }
 
 export const SHIFT_TIMES = ['morning', 'evening', 'night'] as const;
@@ -177,6 +186,7 @@ export interface JobsApi {
   respondToInvite(userId: string, applicationId: string, accept: boolean): Promise<Application>;
   checkIn(userId: string, applicationId: string): Promise<Application>;
   checkOut(userId: string, applicationId: string): Promise<Application>;
+  rateBusiness(userId: string, applicationId: string, stars: number): Promise<Application>;
   summary(userId: string): Promise<WorkerSummary>;
   setAvailable(userId: string, available: boolean): Promise<void>;
 }

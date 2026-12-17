@@ -2,6 +2,9 @@
 import type { Locale } from '@app/shared';
 import type I18n from 'i18next';
 
+// Each restart loads every module again, which is slow before Jest has cached them.
+jest.setTimeout(30_000);
+
 const tick = () => new Promise((resolve) => setTimeout(resolve, 20));
 
 /** Loads fresh copies of the modules, as an app restart does. */

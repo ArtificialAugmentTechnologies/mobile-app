@@ -20,6 +20,7 @@ import CircleCheck from 'lucide-react-native/icons/circle-check';
 import CircleX from 'lucide-react-native/icons/circle-x';
 import Clock from 'lucide-react-native/icons/clock';
 import HandPlatter from 'lucide-react-native/icons/hand-platter';
+import Heart from 'lucide-react-native/icons/heart';
 import Hourglass from 'lucide-react-native/icons/hourglass';
 import House from 'lucide-react-native/icons/house';
 import IdCard from 'lucide-react-native/icons/id-card';
@@ -92,6 +93,7 @@ const icons = {
   evening: Sunset,
   festival: PartyPopper,
   filters: SlidersHorizontal,
+  heart: Heart,
   home: House,
   hourglass: Hourglass,
   idCard: IdCard,

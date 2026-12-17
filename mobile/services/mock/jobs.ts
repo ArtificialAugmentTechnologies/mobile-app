@@ -16,6 +16,7 @@ import {
 import { ruleBasedMatcher } from '@/ai/matching';
 import { ApiError } from '../errors';
 import { loadUser, wait } from './auth';
+import { postedJobs } from './board';
 import { filterJobs } from './filterJobs';
 
 type StoredApplication = Omit<Application, 'job'> & { jobId: string };
@@ -48,6 +49,7 @@ function seeded(
     checkedInAt: null,
     checkedOutAt: null,
     payment: null,
+    stars: null,
     ...extra,
   };
 }
@@ -98,8 +100,11 @@ async function workerProfile(userId: string): Promise<Profile<'worker'> | undefi
 
 async function listings(userId: string, state: WorkerState): Promise<JobListing[]> {
   const home = localityById((await workerProfile(userId))?.localityId ?? 'new_bus_stand');
-  return seedJobs(new Date()).flatMap((job) => {
-    const business = SEED_BUSINESSES.find(({ id }) => id === job.businessId);
+  const posted = await postedJobs();
+  const businesses = [...SEED_BUSINESSES, ...posted.map(({ business }) => business)];
+  const jobs = [...posted.map(({ job }) => job), ...seedJobs(new Date())];
+  return jobs.flatMap((job) => {
+    const business = businesses.find(({ id }) => id === job.businessId);
     const venue = localityById(job.localityId);
     if (!business || !venue) return [];
     const application = state.applications.find(({ jobId }) => jobId === job.id);
@@ -260,6 +265,12 @@ export const mockJobsApi: JobsApi = {
       };
     });
   },
+
+  rateBusiness: (userId, applicationId, stars) =>
+    update(userId, applicationId, ({ status }) => {
+      if (status !== 'completed') throw new ApiError('not_allowed');
+      return { stars };
+    }),
 
   async summary(userId) {
     await wait();

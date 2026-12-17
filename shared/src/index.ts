@@ -1,6 +1,7 @@
 export * from './auth';
 export * from './dates';
 export * from './geo';
+export * from './hiring';
 export * from './jobs';
 export * from './locales';
 export * from './money';
